@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-tools-tableau"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 description = "tools tableau component"
 upstream = []

@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tools-tableau-maintenance
-description: Maintain SigmaOS-tools-tableau (system): tools tableau component
+description: "Maintain SigmaOS-tools-tableau (system): tools tableau component"
 ---
 
 # SigmaOS-tools-tableau Maintenance & Parity Skill

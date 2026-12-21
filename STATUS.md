@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** tools tableau component
+- **Description:** Tableau workbook datasource and dashboard model for SigmaOS BI integration
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-tools-tableau` · Version `0.1.0` · Kind `component` · Category `Components`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

@@ -3,7 +3,7 @@ name = "SigmaOS-tools-tableau"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "tools tableau component"
+description = "Tableau workbook datasource and dashboard model for SigmaOS BI integration"
 upstream = []
 
 [contract]

@@ -7,7 +7,7 @@ description = "Tableau workbook datasource and dashboard model for SigmaOS BI in
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["tools-tableau", "sigmaos-tools-tableau"]
 depends_on = []
 
 [maturity]

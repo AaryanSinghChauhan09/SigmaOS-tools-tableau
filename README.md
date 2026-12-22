@@ -1,6 +1,6 @@
 # SigmaOS-tools-tableau
 
-- **Description:** tools tableau component
+- **Description:** Tableau workbook datasource and dashboard model for SigmaOS BI integration
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~207 non-empty LOC
 - **Tests:** `tests/` present

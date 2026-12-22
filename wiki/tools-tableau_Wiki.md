@@ -4,7 +4,7 @@ tools tableau component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `tools-tableau`, `sigmaos-tools-tableau`
 - **Maturity:** Implemented
 - **Language:** rust
 

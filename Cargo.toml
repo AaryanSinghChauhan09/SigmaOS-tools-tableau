@@ -2,5 +2,5 @@
 name = "tools-tableau"
 version = "0.1.0"
 edition = "2021"
-description = "SigmaOS Tableau workbook and data source connection bridge"
+description = "Tableau workbook datasource and dashboard model for SigmaOS BI integration"
 license = "GPL-3.0-or-later"
